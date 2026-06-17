@@ -1,0 +1,33 @@
+/* PatientCard.css */
+
+.patient-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  border-left: 4px solid #1a73e8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.patient-name {
+  font-weight: bold;
+  font-size: 15px;
+  color: #222;
+}
+
+.patient-age {
+  color: #888;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.disease-badge {
+  background: #e3f2fd;
+  color: #1a73e8;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
